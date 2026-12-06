@@ -4,54 +4,56 @@
 version: 'v0.0.3'
 workflows:
     '.github/workflows/build.yaml':
-        - 'actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744'
-        - 'actions/setup-python@7f4fc3e22c37d6ff65e88745f38bd3157c663f7c'
-        - 'astral-sh/setup-uv@d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86'
+        - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
+        - 'actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0'
+        - 'astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d'
     '.github/workflows/release.yaml':
-        - 'actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5'
-        - 'actions/setup-python@7f4fc3e22c37d6ff65e88745f38bd3157c663f7c'
-        - 'astral-sh/setup-uv@d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86'
-        - 'pypa/gh-action-pypi-publish@ed0c53931b1dc9bd32cbe73a98c7f6766f8a527e'
+        - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
+        - 'actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0'
+        - 'astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d'
+        - 'pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086'
     '.github/workflows/test.yaml':
-        - 'actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744'
-        - 'actions/setup-python@7f4fc3e22c37d6ff65e88745f38bd3157c663f7c'
-        - 'astral-sh/setup-uv@d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86'
-        - 'codecov/codecov-action@ab904c41d6ece82784817410c45d8b8c02684457'
+        - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
+        - 'actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0'
+        - 'astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d'
+        - 'codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5'
 dependencies:
-    'actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5':
-        ref: 'v4.3.1'
-        commit: 'sha1-34e114876b0b11c390a56381ad16ebd13914f8d5'
+    'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1':
+        ref: 'v7.0.1'
+        commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
         owner_id: 44036562
         repo_id: 197814629
-    'actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744':
-        ref: 'v3.6.0'
-        commit: 'sha1-f43a0e5ff2bd294095638e18286ca9a3d1956744'
+    'actions/github-script@ed597411d8f924073f98dfc5c65a23a2325f34cd':
+        ref: 'v8.0.0'
+        commit: 'sha1-ed597411d8f924073f98dfc5c65a23a2325f34cd'
         owner_id: 44036562
-        repo_id: 197814629
-    'actions/setup-python@7f4fc3e22c37d6ff65e88745f38bd3157c663f7c':
-        ref: 'v4.9.1'
-        commit: 'sha1-7f4fc3e22c37d6ff65e88745f38bd3157c663f7c'
-        owner_id: 44036562
-        repo_id: 192625525
-    'actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065':
-        ref: 'v5.6.0'
-        commit: 'sha1-a26af69be951a213d495a4c3e4e4022e16d87065'
+        repo_id: 205262760
+    'actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0':
+        ref: 'v7.1.0'
+        commit: 'sha1-6d4fd22b20465ccc0f7354476588e8df7c9ca0e0'
         owner_id: 44036562
         repo_id: 192625525
-    'astral-sh/setup-uv@d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86':
-        ref: 'v5.4.2'
-        commit: 'sha1-d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86'
+    'actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405':
+        ref: 'v6.2.0'
+        commit: 'sha1-a309ff8b426b58ec0e2a45f0f869d46889d02405'
+        owner_id: 44036562
+        repo_id: 192625525
+    'astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d':
+        ref: 'v10.4.0'
+        commit: 'sha1-1db35dd8eee11c5894872e0b383ae6c406cf738d'
         owner_id: 115962839
         repo_id: 846733598
-    'codecov/codecov-action@ab904c41d6ece82784817410c45d8b8c02684457':
-        ref: 'v3.1.6'
-        commit: 'sha1-ab904c41d6ece82784817410c45d8b8c02684457'
+    'codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5':
+        ref: 'v7.1.1'
+        commit: 'sha1-303a32d7a59b442fa8d48b6a1cc6825c09c847a5'
         owner_id: 8226205
         repo_id: 200299178
-    'pypa/gh-action-pypi-publish@ed0c53931b1dc9bd32cbe73a98c7f6766f8a527e':
-        ref: 'v1.13.0'
-        commit: 'sha1-ed0c53931b1dc9bd32cbe73a98c7f6766f8a527e'
+        uses:
+            - 'actions/github-script@ed597411d8f924073f98dfc5c65a23a2325f34cd'
+    'pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086':
+        ref: 'v1.14.3'
+        commit: 'sha1-7245906fb61fa33a13554f9d5fb856fe61758086'
         owner_id: 647025
         repo_id: 178055147
         uses:
-            - 'actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065'
+            - 'actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405'
