@@ -13,7 +13,7 @@ repos:
         # doesn't work in combination with jupytext hook yet. See https://github.com/mwouts/jupytext/issues/580
         exclude: "docs/notebooks/.*\\.md"
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: 9c89adb347f6b973f4905a4be0051eb2ecf85dea # frozen: v0.13.3
+    rev: 9026c9127e153371d7a78dfcb0c45ae2046a3d10 # frozen: v0.17.6
     hooks:
       - id: ruff
         types_or: [python, pyi, jupyter]
